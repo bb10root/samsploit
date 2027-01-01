@@ -1,0 +1,18 @@
+[version]
+name       = "universal"
+code_start = "0x00"
+
+[functions]
+memcpy = "0x1000"
+sdio_free = "0x1004"
+sdio_alloc = "0x1009"
+sdio_alloc_cmd = "0x100D"
+sdio_free_cmd = "0x1011"
+sdio_setup_cmd = "0x1015"
+sdio_setup_cmd_io = "0x1019"
+sdio_send_cmd = "0x101D"
+sdmmc_unit_ready = "0x1021"
+_sdio_synchronize = "0x1025"
+sdio_set_partition = "0x1029"
+mmc_init_device = "0x102D"
+cam_slogf = "0x1030"

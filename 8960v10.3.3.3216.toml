@@ -1,0 +1,15 @@
+[version]
+name       = "8960v10.3.3.3126"
+code_start = "0x27460"
+
+[functions]
+memcpy = "0x136f0"
+cam_slogf = "0x1398c"
+sdio_alloc = "0x140e1"
+sdio_free = "0x140eb"
+sdio_alloc_cmd = "0x174cb"
+sdio_free_cmd = "0x1751d"
+sdio_setup_cmd = "0x1756b"
+sdio_setup_cmd_io = "0x17575"
+sdio_send_cmd = "0x17591"
+sdmmc_unit_ready = "0x1e53b"
