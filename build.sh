@@ -6,7 +6,7 @@ ntoarmv7-as -o sdmmc.o sdmmc_x.s
 ntoarmv7-ld -o sdmmc.elf sdmmc.o
 ntoarmv7-objcopy -O binary sdmmc.elf sdmmc.bin
 python3 bin2c.py sdmmc.bin anycmd.h
-python3 ../sig_gen.py -i signatures.txt -o signatures.h
+python3 sig_gen.py -i signatures.txt -o signatures.h
 ntoarmv7-gcc patch_devb.c -O2 -DNDEBUG -std=gnu99 -fomit-frame-pointer -I./include -I./include/mmc -o patch_devb
 ntoarmv7-gcc patch_devb_x.c -O2 -DNDEBUG -std=gnu99 -fomit-frame-pointer -I./include -I./include/mmc -o patch_devb_arm
 ntoarmv7-gcc mmc_tool.c -O2 -DNDEBUG -std=gnu99 -ffunction-sections -fdata-sections -fomit-frame-pointer -I./include -I./include/mmc -Wl,--gc-sections -o mmc_tool
