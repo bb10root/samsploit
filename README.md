@@ -4,6 +4,29 @@ This repo has tools to patch the QNX `devb-sdmmc-rim-msmsdcc` storage driver and
 
 This document also describes the injected `sdmmc_raw_cmd_devctl` handler and the `sdmmc_raw_cmd_t` userspace protocol.
 
+
+## Safety & Backups
+
+Always create a **full, verified backup** of your target data, partitions, or firmware before running this tool.
+
+- **Back up first:** Save copies of critical partitions, configuration/NV data, and user files to separate storage before making any modifications.
+- **Verify integrity:** Confirm that your backups are readable and verify their checksums (e.g., `sha256sum`) prior to proceeding.
+- **Ensure stable power:** Avoid running write or patch operations on low battery or unstable USB connections.
+- **Test safely:** Whenever possible, dry-run commands or test on disposable/non-production hardware first.
+
+## Disclaimer
+
+This software is provided **"AS IS"**, without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. **Use entirely at your own risk.** Because this tool interacts with low-level system components, firmware, partitions, or hardware interfaces, incorrect usage or unexpected states may cause permanent data loss, void your warranty, or render your device inoperable ("bricked"). The author(s) and contributors shall not be held liable for any direct, indirect, incidental, or consequential damages resulting from the use or inability to use this software.
+
+This project is the result of independent reverse engineering conducted strictly for **educational, interoperability, preservation, and security research purposes** on devices and software that you **own** or have **explicit authorization** to analyze or modify. It is **not affiliated with, endorsed by, sponsored by, or officially connected to** any hardware manufacturer or software vendor. All product names, logos, and trademarks belong to their respective owners.
+
+This repository does **not** contain proprietary firmware dumps, extracted ROMs, private signing keys, or copyrighted binaries from third-party vendors. Users are solely responsible for obtaining any required files lawfully from their own devices and complying with local laws regarding reverse engineering and interoperability.
+
+## License
+
+This project is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)** — see the [LICENSE](LICENSE) file for full details.
+
+
 ## Contents
 
 1. [Overview](#1-overview)
